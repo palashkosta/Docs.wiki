@@ -1,10 +1,10 @@
 ![](https://github.com/palashkosta/Docs/blob/master/Drawfiles/TestDiagram.svg)## Android Demo-1
 ### Basic App - Compose + MVVM + Coroutine + Retrofit
 
-![Sample Text2](images/TestDiagram.svg)
+![Sample Text2](images/temp.png)
 
-[[/images/TestDiagram.svg|ALT TEXT]]
+[[/images/temp.png|ALT TEXT]]
 
 [Edit](https://app.diagrams.net/?mode=github#Hpalashkosta%2FDocs%2Fmaster%2FDrawfiles%2FTestDiagram.svg)
 
-<img src="images/TestDiagram.svg">
+<img src="images/temp.png">
