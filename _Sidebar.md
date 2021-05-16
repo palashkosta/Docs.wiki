@@ -1,10 +1,10 @@
- - Mobile Home
-	 - Android
-		 - Android Jetpack Compose Reference
-		 - Android Demo-1
-	- iOS
-	- Flutter
-	- KMM
+ - Android
+	 - Jetpack Compose Reference
+	 - Demo-1
+ - iOS
+ - Flutter
+ - KMM
 - Microservices
 - DevOps
 - Cloud
+
