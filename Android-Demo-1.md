@@ -5,4 +5,6 @@
 
 ![Sample Text2](images/TestDiagram.svg)
 
+[[images/TestDiagram.svg|ALT TEXT]]
+
 [Edit](https://app.diagrams.net/?mode=github#Hpalashkosta%2FDocs%2Fmaster%2FDrawfiles%2FTestDiagram.svg)
