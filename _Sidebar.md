@@ -1,8 +1,8 @@
 <ul>
-  <li>Top level page
+  <li>Android Home
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li>Demo-1</li>
+      <li>Demo-2</li>
     </ul>
 </li>
 </ul>
